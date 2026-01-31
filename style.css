@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Roboto", sans-serif;
+  background-color: black;
+}
+.hero {
+  max-width: 1050px;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  margin: 0 auto;
+}
+.sidebar {
+  background-color: rgb(25, 146, 212);
+  width: 200px;
+  height: auto;
+  padding: 20px;
+}
+
+.heading {
+  width: 200px;
+
+  height: 70px;
+  display: flex;
+}
+.logo1 {
+  filter: invert(1);
+  width: 25px;
+  height: 25px;
+}
+.head {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.item {
+  display: flex;
+  padding-left: 6px;
+  margin-bottom: 19px;
+}
+.logo {
+  width: 15px;
+  height: 15px;
+  filter: invert(1);
+}
+.item p {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding-left: 15px;
+}
+.bottom {
+  margin-top: 60px;
+}
+
+.container {
+  background-color: #d5dde6;
+  max-width: calc(1050px - 200px);
+  width: 100%;
+  min-height: 100%;
+}
+.header {
+  height: 135px;
+  background-color: #ffffff;
+  padding: 0 32px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+.search {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding-top: 10px;
+}
+.search-logo {
+  width: 13px;
+  height: 13px;
+  padding-right: 15px;
+}
+.input-search {
+  height: 25px;
+  max-width: 430px;
+  width: 100%;
+  background-color: #d5dde6;
+  border: none;
+  border-radius: 15px;
+}
+.bell-logo {
+  width: 17px;
+  height: 17px;
+  margin-left: 80px;
+}
+.cat-logo {
+  width: 47px;
+  height: 47px;
+  padding: 15px;
+}
+.morgon {
+  margin: 0;
+  font-size: 13px;
+  font-weight: bold;
+}
+.title {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+.cat-logo2 {
+  width: 70px;
+  height: 70px;
+  margin-right: 5px;
+}
+.content {
+  margin-right: 180px;
+}
+.first {
+  font-size: 10px;
+  font-weight: bold;
+}
+.second {
+  font-size: 18px;
+  font-weight: bold;
+}
+.btn {
+  background-color: rgb(25, 146, 212);
+  border: none;
+  margin: 10px;
+  width: 70px;
+  height: 30px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+.main {
+  display: flex;
+}
+.left {
+  max-width: 590px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-left: 10px;
+}
+.projects {
+  height: 45px;
+  font-weight: bold;
+  width: 600px;
+  margin-left: 46px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.main-card {
+  display: flex;
+  position: relative;
+}
+.card {
+  margin: 8px;
+  height: 125px;
+  width: 260px;
+  background-color: #ffffff;
+  border-left: 7px solid hwb(46 13% 10%);
+  border-radius: 10px;
+  position: relative;
+  padding-left: 15px;
+  padding-top: 25px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  position: absolute;
+  top: 110px;
+  right: 15px;
+}
+.card img {
+  width: 20px;
+  height: 20px;
+  padding: 8px;
+}
+.card-title {
+  font-size: 14px;
+  font-weight: bold;
+}
+.card-data {
+  font-size: 12px;
+  color: dimgrey;
+}
+.Rbox {
+  padding: 15px;
+  margin: 10px;
+  height: 210px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+.data1 {
+  font-size: 12px;
+  font-weight: bold;
+}
+.subdata {
+  font-size: 9px;
+  color: dimgrey;
+}
+.right-title {
+  height: 43px;
+  font-weight: bold;
+  margin-left: 17px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.Rbox1 {
+  padding: 7px 0px;
+}
+
+.border {
+  height: 1px;
+  background-color: #d5dde6;
+  margin: 5px;
+}
+.data2 {
+  display: flex;
+}
+.data2 img {
+  width: 35px;
+  height: 35px;
+  margin: 5px;
+  padding-right: 10px;
+}
+.tag {
+  font-size: 12px;
+  font-weight: bold;
+}
+.name {
+  color: dimgrey;
+  font-size: 10px;
+}
+.Rbox2 {
+  padding-top: 10px;
+  padding-left: 10px;
+  margin: 10px;
+  height: 180px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.right-title2 {
+  height: 32px;
+  font-weight: bold;
+  margin-left: 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+.Rdata {
+  margin-top: 8px;
+}
